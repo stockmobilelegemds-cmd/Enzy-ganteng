@@ -1,6 +1,13 @@
 [
     {
         "device_id": "c5624125bef6745d",
+        "key": "nzyganteng",
+        "expirydate": "30-12-8025",
+        "Allowoffline": true
+    },
+    
+    {
+        "device_id": "c5624125bef6745d",
         "key": "nzy-prince",
         "expirydate": "30-12-8025",
         "Allowoffline": true
